@@ -122,7 +122,7 @@ Embedded Controller fan registers require `CAP_SYS_RAWIO` permissions:
 
 ---
 
-## 🛠️ Building Packages From Source
+##  Building Packages From Source
 
 To compile all binaries and build packages for all Linux distributions in one command:
 
@@ -216,7 +216,7 @@ Fan control requires access to the laptop's hardware Embedded Controller (EC) I/
 - Click the **Firmware Reset** button in Custom Mode inside the GUI.
 - Or run `fan-control reset` in terminal.
 
-#### 3. Why does the app show `🔒 Secure Boot Active` / why can't I change fan speeds even after entering my password?
+#### 3. Why does the app show `Secure Boot Active` / why can't I change fan speeds even after entering my password?
 When **UEFI Secure Boot** is enabled in your BIOS, the Linux kernel automatically enforces **Kernel Lockdown** (`[integrity]` mode in `/sys/kernel/security/lockdown`).
 
 Under Kernel Lockdown, Linux strictly blocks raw hardware port access (`ioperm` / `inb` / `outb` to Embedded Controller ports `0x62`/`0x66`) — even for `root` (UID 0) or binaries with `CAP_SYS_RAWIO`.
